@@ -6,3 +6,6 @@ with engine.connect() as connection:
     result = connection.execute('SELECT * FROM test_table')
     for row in result:
         print(row)
+
+# Path: yoyo_test.py
+# date: 2024-01-01
